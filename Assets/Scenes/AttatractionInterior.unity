@@ -1470,9 +1470,12 @@ MonoBehaviour:
   altSprite1: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   altSprite2: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8204,7 +8207,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!114 &407114894
@@ -8255,6 +8258,9 @@ MonoBehaviour:
   interactSound: {fileID: 0}
   itemUseSounds:
   - {fileID: 8300000, guid: 002e028d59a5a0b4a8610b7fd7bd51c2, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -24926,7 +24932,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!114 &1364660723

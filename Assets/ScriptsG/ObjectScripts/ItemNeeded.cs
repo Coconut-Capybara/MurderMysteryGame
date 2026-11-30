@@ -186,6 +186,7 @@ public class ItemNeeded : MonoBehaviour
     {
         animationPlaying = true;
         knifePanel.gameObject.SetActive(true);
+        knifeAnimLength = 1.35f;
         while (animationPlaying)
         {
             for(int i = 0; i < 1 ;i++)
