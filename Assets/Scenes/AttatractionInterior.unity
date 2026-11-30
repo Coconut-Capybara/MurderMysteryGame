@@ -28340,8 +28340,8 @@ MonoBehaviour:
   interiorMusicClip: {fileID: 8300000, guid: ec5928738146533429121ac3e65e6352, type: 3}
   resultsBeginningClip: {fileID: 8300000, guid: 965ce311f5e76564f80afc2dbbca14e0, type: 3}
   resultsEndingClip: {fileID: 8300000, guid: 65b1f944bc7dfa6418da20d1af59763b, type: 3}
-  resultsEndTime: 43
-  resultsLoopEndTime: 38
+  resultsEndTime: 51.686
+  resultsLoopEndTime: 47.227
 --- !u!1 &1502644009
 GameObject:
   m_ObjectHideFlags: 0
@@ -34415,7 +34415,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeController
   hoursLeft: 0
   minutesLeft: 0
-  isTesting: 1
+  isTesting: 0
   debugTimeLeft: 100
   timePanel: {fileID: 579747944}
   timeAwayText: {fileID: 1022981996}
