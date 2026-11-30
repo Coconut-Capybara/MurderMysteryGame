@@ -507,6 +507,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &7275884
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1529,6 +1530,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 1.35
+  animationPlaying: 0
 --- !u!1 &18061575
 GameObject:
   m_ObjectHideFlags: 0
@@ -1723,6 +1725,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &22617579
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4139,6 +4142,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!1 &167227847
 GameObject:
   m_ObjectHideFlags: 0
@@ -5980,6 +5984,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &318202960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7031,6 +7036,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!1 &368876347
 GameObject:
   m_ObjectHideFlags: 0
@@ -8198,6 +8204,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &407114894
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8828,6 +8835,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &428883819
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9591,6 +9599,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &454600095
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15999,6 +16008,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &787807736
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22175,7 +22185,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1203201461
 RectTransform:
   m_ObjectHideFlags: 0
@@ -22192,7 +22202,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 81, y: 106.8644}
+  m_AnchoredPosition: {x: -400, y: -234}
   m_SizeDelta: {x: 710.0345, y: 710.0345}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1203201462
@@ -23866,6 +23876,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &1265145528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24910,6 +24921,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &1364660723
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25523,6 +25535,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
   book1: {fileID: 37265117}
   book2: {fileID: 922923885}
   bookShelf: {fileID: 1380806732}
@@ -26384,6 +26397,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!1 &1420381176
 GameObject:
   m_ObjectHideFlags: 0
@@ -28873,6 +28887,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!1 &1527123680
 GameObject:
   m_ObjectHideFlags: 0
@@ -29512,6 +29527,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &1563457457
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30986,6 +31002,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
 --- !u!114 &1614846988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32743,6 +32760,7 @@ MonoBehaviour:
   changesItemDesc: 0
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
+  animationPlaying: 0
   key: {fileID: 0}
   objectProperties: {fileID: 0}
   itemUseTime: 0
@@ -34242,6 +34260,7 @@ MonoBehaviour:
   inPrompt: 0
   inGame: 0
   itemUseSoundController: {fileID: 1840529628}
+  itemNeeded: {fileID: 0}
   cursorState: 0
 --- !u!114 &1840529616
 MonoBehaviour:
@@ -34415,7 +34434,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeController
   hoursLeft: 0
   minutesLeft: 0
-  isTesting: 0
+  isTesting: 1
   debugTimeLeft: 100
   timePanel: {fileID: 579747944}
   timeAwayText: {fileID: 1022981996}
@@ -36553,7 +36572,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1926563101
 RectTransform:
   m_ObjectHideFlags: 0
@@ -36571,8 +36590,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -220.72496, y: -165.5437}
-  m_SizeDelta: {x: -154.6096, y: -115.9573}
+  m_AnchoredPosition: {x: 36.646027, y: 27.484512}
+  m_SizeDelta: {x: 771.926, y: 578.9443}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1926563102
 MonoBehaviour:
@@ -38490,9 +38509,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 0}
-  isInteractable: 1
+  isInteractable: 0
   isGrabbable: 0
-  canUseOn: 1
+  canUseOn: 0
   consumable: 0
   givesPrompt: 0
   timeLock: 1

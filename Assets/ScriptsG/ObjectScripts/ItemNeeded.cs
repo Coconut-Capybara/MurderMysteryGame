@@ -45,6 +45,10 @@ public class ItemNeeded : MonoBehaviour
 
     [SerializeField] private GameObject knifePanel;
     [SerializeField] private float knifeAnimLength;
+
+    public bool animationPlaying;
+
+
     /// <summary>
     /// Base function for item interaction
     /// </summary>
@@ -180,8 +184,7 @@ public class ItemNeeded : MonoBehaviour
 
     public IEnumerator ButterflyKnifeMLG()
     {
-        bool animationPlaying = true;
-        //knifeAnimLength = 1.35f;
+        animationPlaying = true;
         knifePanel.gameObject.SetActive(true);
         while (animationPlaying)
         {
