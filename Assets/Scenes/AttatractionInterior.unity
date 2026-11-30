@@ -4682,9 +4682,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -5468,9 +5469,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8197,7 +8199,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 407114891}
-  isInteractable: 0
+  isInteractable: 1
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
@@ -8228,9 +8230,10 @@ MonoBehaviour:
   altSprite1: {fileID: -642730735, guid: 229cbebc584372b47b4fe2d34bb51bcb, type: 3}
   altSprite2: {fileID: 1012826350, guid: 229cbebc584372b47b4fe2d34bb51bcb, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 002e028d59a5a0b4a8610b7fd7bd51c2, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8580,9 +8583,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -15760,9 +15764,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -16602,9 +16607,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -23457,9 +23463,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -28226,9 +28233,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -29070,9 +29078,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -30190,9 +30199,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -30921,9 +30931,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -34140,7 +34151,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeController
   hoursLeft: 0
   minutesLeft: 0
-  isTesting: 0
+  isTesting: 1
   debugTimeLeft: 100
   timePanel: {fileID: 579747944}
   timeAwayText: {fileID: 1022981996}
@@ -36475,9 +36486,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -36811,9 +36823,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 6b3608b2d3c7eb049b6ecd5b270c5044, type: 3}
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
