@@ -8825,7 +8825,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 0}
-  isInteractable: 1
+  isInteractable: 0
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
@@ -13717,7 +13717,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 647298169}
-  isInteractable: 1
+  isInteractable: 0
   isGrabbable: 1
   canUseOn: 0
   consumable: 0
@@ -33127,7 +33127,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 1776860374}
-  isInteractable: 1
+  isInteractable: 0
   isGrabbable: 0
   canUseOn: 0
   consumable: 0
