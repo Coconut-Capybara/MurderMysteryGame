@@ -61,7 +61,6 @@ public class ItemInspections : MonoBehaviour
     {
         inDelay = true;
         yield return new WaitForSeconds(delay);
-        print("ping");
         ShowItemDescPanel(item);
     }
     /// <summary>

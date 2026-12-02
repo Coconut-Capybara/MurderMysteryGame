@@ -27,6 +27,9 @@ public class EndGameHandler : MonoBehaviour
     [SerializeField] private float textSpeed;
     [SerializeField] private GameObject menuButton;
     [SerializeField] private TMP_Text endTimeText;
+    [SerializeField] private Image endPhotoGO;
+    [SerializeField] private Sprite[] endPhotos;
+    [SerializeField] private float opacityOffset;
     InputAction instantEnd;
     InputAction restart;
     private int timeRemaining;
@@ -67,21 +70,29 @@ public class EndGameHandler : MonoBehaviour
         bgController.ResultsMusic();
         switch (totalHardEvidence)
         {
-            case 0: StartCoroutine(ShowText(endings[0])); break;
-            case 1: StartCoroutine(ShowText(endings[1])); break;
-            case 2: StartCoroutine(ShowText(endings[2])); break;
-            case 3: StartCoroutine(ShowText(endings[3])); break;
-            case 4: StartCoroutine(ShowText(endings[4])); break;
+            case 0: StartCoroutine(ShowText(endings[0]));
+                endPhotoGO.sprite = endPhotos[0]; break;
+            case 1: StartCoroutine(ShowText(endings[1]));
+                endPhotoGO.sprite = endPhotos[1]; break;
+            case 2: StartCoroutine(ShowText(endings[2]));
+                endPhotoGO.sprite = endPhotos[2]; break;
+            case 3: StartCoroutine(ShowText(endings[3]));
+                endPhotoGO.sprite = endPhotos[3]; break;
+            case 4: StartCoroutine(ShowText(endings[4]));
+                endPhotoGO.sprite = endPhotos[4]; break;
         }
     }
     private IEnumerator ShowText(string _prompt)
     {
         int i = 0;
         endText.text = "";
+        float opacity = 0;
         while (i < _prompt.Length)
         {
             endText.text += _prompt[i];
             i++;
+            opacity += opacityOffset;
+            endPhotoGO.color = new Color(1, 1, 1, opacity);
             yield return new WaitForSeconds(textSpeed);
         }
         timeRemaining = TimeController.timeLeft;
