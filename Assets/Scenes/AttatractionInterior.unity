@@ -1460,15 +1460,13 @@ MonoBehaviour:
   - 
   - Would you like to use the knife on the actor?
   - Would you like to give this snack to the scare actor?
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: '"I''d help you figure some stuff out, but I''m feeling too hungry to
     think."'
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: '"Remember, Boar''s the oldest, Deer''s the youngest."'
-  disableTimeLock: 1
-  disableTimeLockTime: 5
   itemSprite: {fileID: -1017153484, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   highlightSprite: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   altSprite1: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
@@ -4004,7 +4002,7 @@ MonoBehaviour:
   - 
   - Would you like to try and hit the bear's head with the hammer?
   - Would you like to use the butterfly kinfe?
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: A taxidermied bear, or maybe an animatronic. Either way, it's missing
     an eye.
@@ -16176,7 +16174,7 @@ MonoBehaviour:
     the knife for a bit and accidentally waste 5 minutes.
   timeText:
   - Would you like to use the butterfly knife to open the box?
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: A box.. I could use something to open it up
   itemChangesDesc: 0
@@ -25097,7 +25095,7 @@ MonoBehaviour:
   timeText:
   - 
   - Do you want to use the butterfly knife?
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: A heavy duty safe. I'll have to find a code to open it.
   itemChangesDesc: 1
@@ -26407,14 +26405,16 @@ MonoBehaviour:
   resultsText:
   - 'You open the trapdoor, and find a crowbar inside!  '
   - After a bit of trying, you smash one of the chain links, opening the trapdoor.
-  - With imense effort, you were able to break open the trapdoor.
+    You find a crowbar inside.
+  - With imense effort, you were able to break open the trapdoor. You find a crowbar
+    inside.
   - You did some sick tricks with the butterfly knife. Great use of time champ...
   timeText:
   - Attempt to cut the chain locking the trapdoor?
   - Try to smash the chain with the hammer?
   - Do you want to use the hatchet to break open the trapdoor?
   - 'Do you want to use the butterfly knife? '
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: A trapdoor. Probably has some useful equipment in there.
   itemChangesDesc: 1
@@ -28952,7 +28952,7 @@ MonoBehaviour:
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
-  givesPrompt: 0
+  givesPrompt: 1
   timeLock: 0
   isHardEvidence: 0
   timeUsage: 050000000a00000005000000
@@ -28964,7 +28964,7 @@ MonoBehaviour:
   - Would you like to use the hammer to break open the bottle?
   - Would you like to use the crowbar to smash open the bottle?
   - Do you want to use the butterfly knife?
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: A ship in a bottle. Looking closer, there's a key inside as well!
   itemChangesDesc: 1
@@ -29764,7 +29764,7 @@ MonoBehaviour:
     the knife for a bit and accidentally waste 5 minutes.
   timeText:
   - Would you like to use the butterfly knife to open the box?
-  disableTimeLock: 0
+  disableTimeLock: 1
   disableTimeLockTime: 0
   itemDesc: A box.. I can use something to open it
   itemChangesDesc: 0
