@@ -1228,9 +1228,10 @@ MonoBehaviour:
   altSprite1: {fileID: 1083886874, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
   altSprite2: {fileID: 1083886874, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -1467,9 +1468,12 @@ MonoBehaviour:
   altSprite1: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   altSprite2: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 7ade697e44bfd074ba9fdeb714ca4578, type: 3}
+  - {fileID: 0}
+  - {fileID: 8300000, guid: 7ade697e44bfd074ba9fdeb714ca4578, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -4000,9 +4004,10 @@ MonoBehaviour:
   altSprite1: {fileID: -2143115785, guid: a4da952ec58fb684aba83ae20d8af2a9, type: 3}
   altSprite2: {fileID: -2143115785, guid: a4da952ec58fb684aba83ae20d8af2a9, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 134fdcc5311a2cf4d910b5394948d5d5, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -5757,9 +5762,10 @@ MonoBehaviour:
   altSprite1: {fileID: 1846928265, guid: 471cc604b68dc50438127689d9b4b53e, type: 3}
   altSprite2: {fileID: 1846928265, guid: 471cc604b68dc50438127689d9b4b53e, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -7424,9 +7430,10 @@ MonoBehaviour:
   altSprite1: {fileID: 2113913130, guid: cafcee04caeed2548aaf86afd1da5963, type: 3}
   altSprite2: {fileID: 2113913130, guid: cafcee04caeed2548aaf86afd1da5963, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8233,7 +8240,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 002e028d59a5a0b4a8610b7fd7bd51c2, type: 3}
+  - {fileID: 8300000, guid: dfd0a8279e798ee4ca5335b764a65304, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -9895,9 +9902,10 @@ MonoBehaviour:
   altSprite1: {fileID: -1292928020, guid: bf862f39441f9804daeaba78d53d7ec7, type: 3}
   altSprite2: {fileID: -1292928020, guid: bf862f39441f9804daeaba78d53d7ec7, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -13907,9 +13915,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -16786,9 +16795,10 @@ MonoBehaviour:
   altSprite1: {fileID: -1559828744, guid: e49d5367ba1c7c544b6d996f92460247, type: 3}
   altSprite2: {fileID: -203610382, guid: e49d5367ba1c7c544b6d996f92460247, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 391525554}
   hardEvidenceSprite: {fileID: -1559828744, guid: e49d5367ba1c7c544b6d996f92460247, type: 3}
   hardEvidenceDesc: A note written by the convicted employee. This should prove they
@@ -21726,9 +21736,10 @@ MonoBehaviour:
   altSprite1: {fileID: 709392081, guid: 125f92cfac91fba468835198c1d59843, type: 3}
   altSprite2: {fileID: 709392081, guid: 125f92cfac91fba468835198c1d59843, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -25243,9 +25254,10 @@ MonoBehaviour:
   altSprite1: {fileID: 1876734663, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
   altSprite2: {fileID: -672972822, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -37416,9 +37428,10 @@ MonoBehaviour:
   altSprite1: {fileID: -2019829017, guid: d047df0d1a11e6a44b61ef92a8e9deb9, type: 3}
   altSprite2: {fileID: -2019829017, guid: d047df0d1a11e6a44b61ef92a8e9deb9, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -39038,9 +39051,10 @@ MonoBehaviour:
   altSprite1: {fileID: 352450912, guid: 2d272e77bbed72d4394b479fe2e9d91f, type: 3}
   altSprite2: {fileID: 2127960050, guid: 2d272e77bbed72d4394b479fe2e9d91f, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
