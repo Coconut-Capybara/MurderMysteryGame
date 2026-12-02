@@ -2772,6 +2772,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -2984,6 +2985,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -1731815651, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   highlightSprite: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   altSprite1: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
@@ -3943,6 +3945,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -4313,6 +4316,9 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
+  knifePanel: {fileID: 0}
+  knifeAnimLength: 0
+  animationPlaying: 0
   isLocked: 1
   sceneTransController: {fileID: 1840529617}
 --- !u!65 &573199878
@@ -4366,6 +4372,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 1762484257, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   highlightSprite: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   altSprite1: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
@@ -4982,6 +4989,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -5752,6 +5760,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -6612,8 +6621,11 @@ MonoBehaviour:
   playerCam: {fileID: 1840529610}
   currentItem: {fileID: 0}
   hoverItem: {fileID: 0}
+  itemUseLock: 0
   inPrompt: 0
   inGame: 0
+  itemUseSoundController: {fileID: 0}
+  itemNeeded: {fileID: 0}
   cursorState: 0
 --- !u!4 &736103774
 Transform:
@@ -6842,6 +6854,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -7086,6 +7099,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -7343,6 +7357,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -124036167, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
   highlightSprite: {fileID: -2124162544, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
   altSprite1: {fileID: -2124162544, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
@@ -8213,6 +8228,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -8818,6 +8834,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 193620687, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
   highlightSprite: {fileID: 461018611, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
   altSprite1: {fileID: 461018611, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
@@ -9128,7 +9145,8 @@ MonoBehaviour:
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
+  disableTimeLock: 1
+  disableTimeLockTime: 0
   itemSprite: {fileID: -316340405, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   highlightSprite: {fileID: 1864126737, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   altSprite1: {fileID: 969851866, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
@@ -9239,6 +9257,9 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
+  knifePanel: {fileID: 0}
+  knifeAnimLength: 0
+  animationPlaying: 0
   key: {fileID: 0}
   objectProperties: {fileID: 0}
   itemUseTime: 0
@@ -9671,6 +9692,9 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
+  knifePanel: {fileID: 0}
+  knifeAnimLength: 0
+  animationPlaying: 0
   isLocked: 1
   sceneTransController: {fileID: 0}
 --- !u!114 &1215213240
@@ -9703,6 +9727,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 1762484257, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   highlightSprite: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   altSprite1: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
@@ -10360,6 +10385,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -11025,6 +11051,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -11721,6 +11748,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -11956,7 +11984,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeController
   hoursLeft: 0
   minutesLeft: 60
-  isTesting: 0
+  isTesting: 1
   debugTimeLeft: 100
   timePanel: {fileID: 222521005}
   timeAwayText: {fileID: 361799325}
@@ -12242,6 +12270,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -12996,6 +13025,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -13797,6 +13827,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -14339,6 +14370,9 @@ MonoBehaviour:
   textSpeed: 0
   menuButton: {fileID: 0}
   endTimeText: {fileID: 0}
+  endPhotoGO: {fileID: 0}
+  endPhotos: []
+  opacityOffset: 0
 --- !u!82 &1840529619
 AudioSource:
   m_ObjectHideFlags: 0
@@ -14753,6 +14787,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -1731815651, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   highlightSprite: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   altSprite1: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
@@ -15754,6 +15789,7 @@ MonoBehaviour:
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
   disableTimeLock: 0
+  disableTimeLockTime: 0
   itemSprite: {fileID: -2127731599, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   highlightSprite: {fileID: 503531864, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   altSprite1: {fileID: 503531864, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
@@ -15792,6 +15828,9 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
+  knifePanel: {fileID: 0}
+  knifeAnimLength: 0
+  animationPlaying: 0
   key: {fileID: 3043295151955953431, guid: f5ed07d89a75df543b4a350083606087, type: 3}
   objectProperties: {fileID: 0}
   itemUseTime: 0
