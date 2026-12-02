@@ -1183,7 +1183,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: ac345af95cab395488b3fae00d0818a3, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &12259092
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5727,7 +5727,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: a11dfabe1bf0b054c82d364dbad3db3f, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &312354721
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7402,7 +7402,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 401a0c2bce766314d9d792f6e4ce4d0a, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &382853812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7454,7 +7454,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8264,7 +8264,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 002e028d59a5a0b4a8610b7fd7bd51c2, type: 3}
+  - {fileID: 8300000, guid: dfd0a8279e798ee4ca5335b764a65304, type: 3}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
@@ -9887,7 +9887,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: c143d2a1da15d3b40a1c61620e3ea471, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &459105870
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9939,7 +9939,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -12021,6 +12021,117 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 579747944}
   m_CullTransparentMesh: 1
+--- !u!1 &591146063
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 591146064}
+  - component: {fileID: 591146067}
+  - component: {fileID: 591146066}
+  - component: {fileID: 591146065}
+  m_Layer: 7
+  m_Name: Cube (21)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &591146064
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591146063}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0.017, y: 0.20050609, z: -0.136}
+  m_LocalScale: {x: 0.006437185, y: 2.2836719, z: 5.89515}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 636219074}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &591146065
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591146063}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &591146066
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591146063}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &591146067
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591146063}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &591403576
 GameObject:
   m_ObjectHideFlags: 0
@@ -13493,7 +13604,8 @@ Transform:
   m_LocalPosition: {x: -81.44, y: -32.3, z: 63.79}
   m_LocalScale: {x: 10.330601, y: 10.330601, z: 10.330601}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 591146064}
   m_Father: {fileID: 445031303}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!114 &636219075
@@ -13522,7 +13634,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 0}
   isInteractable: 0
-  isGrabbable: 0
+  isGrabbable: 1
   canUseOn: 0
   consumable: 0
   givesPrompt: 1
@@ -13645,8 +13757,8 @@ MonoBehaviour:
   playerInteract: {fileID: 1840529615}
   hardEvidencePanel: {fileID: 1157245646}
   hardEvidenceText: {fileID: 1261870433}
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!1 &644194060
 GameObject:
   m_ObjectHideFlags: 0
@@ -13786,9 +13898,10 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -13914,7 +14027,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 81180f53294f8544e9131da3642a253d, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &651442032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13954,7 +14067,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -16069,9 +16182,10 @@ MonoBehaviour:
   altSprite1: {fileID: 21300000, guid: 401339f75295eb6489c2c4020785fef1, type: 3}
   altSprite2: {fileID: 21300000, guid: 401339f75295eb6489c2c4020785fef1, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 4fa45eb780f925c42a70f016f59870b3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -21729,7 +21843,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 782532d3e9711c7408e7b7961239f947, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &1177237757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24700,7 +24814,7 @@ GameObject:
   - component: {fileID: 1319131303}
   - component: {fileID: 1319131302}
   m_Layer: 0
-  m_Name: 2D_Wardrobe_Bed_0
+  m_Name: VERYIMPORTANT
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24795,7 +24909,7 @@ Transform:
   m_GameObject: {fileID: 1319131301}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -23.808098, y: -1.2667466, z: -12.77746}
+  m_LocalPosition: {x: -23.808098, y: -1.384, z: -12.77746}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25516,7 +25630,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
+  - {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -28802,9 +28916,12 @@ MonoBehaviour:
   altSprite1: {fileID: 1705473089, guid: 3d9a83293923cf446942710c41054009, type: 3}
   altSprite2: {fileID: 1705473089, guid: 3d9a83293923cf446942710c41054009, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 584d213c62db10d44862ccada8d2dcff, type: 3}
+  - {fileID: 8300000, guid: 584d213c62db10d44862ccada8d2dcff, type: 3}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -29599,9 +29716,10 @@ MonoBehaviour:
   altSprite1: {fileID: 21300000, guid: bba00730324561a46a68b6ee34851444, type: 3}
   altSprite2: {fileID: 21300000, guid: bba00730324561a46a68b6ee34851444, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 4fa45eb780f925c42a70f016f59870b3, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -37764,7 +37882,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 3711bde2fcb956246b8ca3398a236c0b, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &1994962210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37816,7 +37934,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -39387,7 +39505,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 56649c4aca68833439473295a236299a, type: 3}
   canvas: {fileID: 3003317782893212538}
-  grabAudio: {fileID: 0}
+  grabAudio: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
 --- !u!114 &2069781739
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39439,7 +39557,7 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: 374b4e94f5ef7b04a9107028a2233fe3, type: 3}
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
