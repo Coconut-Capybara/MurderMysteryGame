@@ -40,6 +40,11 @@ public class ObjectProperties : MonoBehaviour
     public string[] resultsText;
     [Tooltip("Describes what the player will do to pass time")]
     public string[] timeText;
+    [Tooltip("Whether timeLock can ever occur for this object.")]
+    public bool disableTimeLock;
+    [Tooltip("The disableTimeLock time use to use")]
+    public int disableTimeLockTime;
+
     [Header("Item Description")]
     [Tooltip("The text that shows up in the bottom left when hovering over an object for long enough. " +
         "Panel will only appear if this is not null")]
@@ -51,10 +56,6 @@ public class ObjectProperties : MonoBehaviour
     [Tooltip("The item description that will show up after using an item on this object. " +
         "Is only used if itemChangesDesc is true")]
     public string itemUseChangeDesc;
-    [Tooltip("Whether timeLock can ever occur for this object.")]
-    public bool disableTimeLock;
-    [Tooltip("The disableTimeLock time use to use")]
-    public int disableTimeLockTime;
 
     [Header("Item Sprites")]
     [Tooltip("The item sprite when the game starts and is not being hovered over")]
