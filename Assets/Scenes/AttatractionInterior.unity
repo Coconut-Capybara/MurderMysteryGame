@@ -1183,6 +1183,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: ac345af95cab395488b3fae00d0818a3, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &12259092
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5724,6 +5725,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: a11dfabe1bf0b054c82d364dbad3db3f, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &312354721
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7397,6 +7399,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 401a0c2bce766314d9d792f6e4ce4d0a, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &382853812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9880,6 +9883,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: c143d2a1da15d3b40a1c61620e3ea471, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &459105870
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13855,6 +13859,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 4d5ff387521a8f04cb7c6499b11c3631, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!1 &651442029
 GameObject:
   m_ObjectHideFlags: 0
@@ -13904,6 +13909,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 81180f53294f8544e9131da3642a253d, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &651442032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16774,6 +16780,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 8200676748390764321, guid: 4b02c1484783bb649bec4775177ac440, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &834823755
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21715,6 +21722,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 782532d3e9711c7408e7b7961239f947, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &1177237757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26809,6 +26817,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 8200676748390764321, guid: 4b02c1484783bb649bec4775177ac440, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &1431303705
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31356,6 +31365,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 1532536772341162781, guid: 9cd51f594790e1e45bb2d8356962d439, type: 3}
   canvas: {fileID: 0}
+  grabAudio: {fileID: 0}
 --- !u!114 &1634282935
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32317,6 +32327,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 316c17a57a312ce4fbde9bd1d827ba4a, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &1704227967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37744,6 +37755,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 3711bde2fcb956246b8ca3398a236c0b, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &1994962210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39365,6 +39377,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabbableObject
   itemIconGO: {fileID: 3043295151955953431, guid: 56649c4aca68833439473295a236299a, type: 3}
   canvas: {fileID: 3003317782893212538}
+  grabAudio: {fileID: 0}
 --- !u!114 &2069781739
 MonoBehaviour:
   m_ObjectHideFlags: 0
