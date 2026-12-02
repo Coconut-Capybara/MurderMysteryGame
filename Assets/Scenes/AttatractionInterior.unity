@@ -338,7 +338,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -108.000015, y: 35}
+  m_AnchoredPosition: {x: -113.000015, y: 150}
   m_SizeDelta: {x: 527.8, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4784059
@@ -10533,7 +10533,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &488544284
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10548,11 +10548,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 676624085}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 17.1, y: -154.8}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 22.7, y: 0}
   m_SizeDelta: {x: 527.8, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0, y: 0}
 --- !u!114 &488544285
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34647,13 +34647,23 @@ MonoBehaviour:
   endGamePanel: {fileID: 676624084}
   endText: {fileID: 4784059}
   endings:
-  - 'You ran out of time, and got nothing in return. The criminal got away. '
-  - You only found one piece of evidence, which wasn't nearly enough to put the murdered
-    away.
-  - You managed to get 2 pieces of evidence, but it still wasn't enough.
-  - You found 3 pieces of evidence, which put them away, but only for 6 months.
-  - You found all the pieces you needed, and was able to get the murderous ex employee
-    a life sentence.
+  - You utterly failed to find any evidence, despite your years of experience. After
+    your long night, you just want to rest. Unfortunately the man that will now go
+    free wants you to sleep permanently.
+  - This case was harder than you anticipated and were only able to find one piece
+    of evidence. This is a stain on your reputation and the detective bureau no longer
+    wishes to be associated with you.
+  - You were halfway to cracking open this case; close but no cigar. Maybe if this
+    case was not so last minute, you could have been able to find the evidence you
+    needed.
+  - So you were able to get the murderer behind bars but the case wasn't as strong
+    as you wanted. You feel a pain in your chest that you could have done better.
+    The guilt of not putting this murderer away for life will weigh heavy on you
+    for the rest of your days.
+  - Despite the time constraints, you were the right detective for the job. Not only
+    did you find every piece of evidence you needed but you were able to put away
+    the murderer for life. The next case better not be this rushed but you will not
+    complain about the bonus you got.
   evidenceNum: {fileID: 866243891}
   journalImages:
   - {fileID: 605113099}
@@ -36441,7 +36451,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1907246847}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 3.38, y: 3.38, z: 3.38}
   m_ConstrainProportionsScale: 1
@@ -36450,8 +36460,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 263.27, y: 34.67}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: 270, y: 35}
+  m_SizeDelta: {x: 90, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1907246849
 MonoBehaviour:
@@ -36792,7 +36802,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1919218572
 RectTransform:
   m_ObjectHideFlags: 0
