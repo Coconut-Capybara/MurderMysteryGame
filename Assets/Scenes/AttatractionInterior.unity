@@ -4143,7 +4143,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!1 &167227847
@@ -9607,7 +9607,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!114 &454600095
@@ -16017,7 +16017,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!114 &787807736
@@ -26409,7 +26409,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!1 &1420381176
@@ -28900,7 +28900,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!1 &1527123680
@@ -29541,7 +29541,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!114 &1563457457
@@ -31017,7 +31017,7 @@ MonoBehaviour:
   givesHardEvidence: 0
   hardEvidenceGO: {fileID: 0}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
+  knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
 --- !u!114 &1614846988
