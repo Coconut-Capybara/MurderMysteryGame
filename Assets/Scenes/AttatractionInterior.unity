@@ -1467,6 +1467,8 @@ MonoBehaviour:
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: '"Remember, Boar''s the oldest, Deer''s the youngest."'
+  disableTimeLock: 1
+  disableTimeLockTime: 5
   itemSprite: {fileID: -1017153484, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   highlightSprite: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   altSprite1: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
@@ -1476,7 +1478,7 @@ MonoBehaviour:
   interactSound: {fileID: 0}
   itemUseSounds:
   - {fileID: 8300000, guid: 7ade697e44bfd074ba9fdeb714ca4578, type: 3}
-  - {fileID: 0}
+  - {fileID: 8300000, guid: 498dce188af908445b0e86e44a151d92, type: 3}
   - {fileID: 8300000, guid: 7ade697e44bfd074ba9fdeb714ca4578, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
@@ -4018,6 +4020,8 @@ MonoBehaviour:
   interactSound: {fileID: 0}
   itemUseSounds:
   - {fileID: 8300000, guid: 134fdcc5311a2cf4d910b5394948d5d5, type: 3}
+  - {fileID: 8300000, guid: 134fdcc5311a2cf4d910b5394948d5d5, type: 3}
+  - {fileID: 8300000, guid: 498dce188af908445b0e86e44a151d92, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8265,7 +8269,7 @@ MonoBehaviour:
   interactSound: {fileID: 0}
   itemUseSounds:
   - {fileID: 8300000, guid: dfd0a8279e798ee4ca5335b764a65304, type: 3}
-  - {fileID: 0}
+  - {fileID: 8300000, guid: 498dce188af908445b0e86e44a151d92, type: 3}
   - {fileID: 0}
   - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
@@ -26427,6 +26431,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: d0870c964a2354d8094ce31e769a7290, type: 3}
   - {fileID: 8300000, guid: d0870c964a2354d8094ce31e769a7290, type: 3}
   - {fileID: 8300000, guid: d0870c964a2354d8094ce31e769a7290, type: 3}
+  - {fileID: 8300000, guid: 498dce188af908445b0e86e44a151d92, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
