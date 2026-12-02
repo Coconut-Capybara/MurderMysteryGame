@@ -287,12 +287,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermy deer head.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -914139331, guid: deda486c42380924a8c580a993f18a77, type: 3}
   highlightSprite: {fileID: -42327806, guid: deda486c42380924a8c580a993f18a77, type: 3}
   altSprite1: {fileID: 0}
@@ -537,12 +537,12 @@ MonoBehaviour:
   - 
   - Do you want to use the coathanger to lockpick this lock?
   - Do you want to use the coathanger to lockpick this lock?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A yellow lock.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -385664693, guid: dcf564576884d254c954ec50d0208f0d, type: 3}
   highlightSprite: {fileID: 1344264920, guid: dcf564576884d254c954ec50d0208f0d, type: 3}
   altSprite1: {fileID: 0}
@@ -929,12 +929,12 @@ MonoBehaviour:
   resultsText:
   - 
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -762071, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   highlightSprite: {fileID: -439509161, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   altSprite1: {fileID: 0}
@@ -1074,12 +1074,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 21300000, guid: 79f92d9f451323f44a192c22e5b651e5, type: 3}
   highlightSprite: {fileID: 21300000, guid: 0a21a3be9d315d140bb29d731bb979aa, type: 3}
   altSprite1: {fileID: 0}
@@ -1221,12 +1221,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A hatchet.. looks sharp and powerful, yet a bit fragile.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1083886874, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
   highlightSprite: {fileID: -37387322, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
   altSprite1: {fileID: 1083886874, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
@@ -1460,13 +1460,13 @@ MonoBehaviour:
   - 
   - Would you like to use the knife on the actor?
   - Would you like to give this snack to the scare actor?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: '"I''d help you figure some stuff out, but I''m feeling too hungry to
     think."'
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: '"Remember, Boar''s the oldest, Deer''s the youngest."'
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1017153484, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   highlightSprite: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
   altSprite1: {fileID: 1731844645, guid: 5169dd8dd35add148b0dc12e5c93375f, type: 3}
@@ -1760,12 +1760,12 @@ MonoBehaviour:
   - 
   - Do you want to use the coathanger to lockpick this lock?
   - Do you want to use the coathanger to lockpick this lock?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: An orange lock
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1005807320, guid: dcf564576884d254c954ec50d0208f0d, type: 3}
   highlightSprite: {fileID: 831736981, guid: dcf564576884d254c954ec50d0208f0d, type: 3}
   altSprite1: {fileID: 0}
@@ -2729,12 +2729,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -3133,12 +3133,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 137076939, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
   highlightSprite: {fileID: -39248358, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
   altSprite1: {fileID: -858309015, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
@@ -4002,13 +4002,13 @@ MonoBehaviour:
   - 
   - Would you like to try and hit the bear's head with the hammer?
   - Would you like to use the butterfly kinfe?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermied bear, or maybe an animatronic. Either way, it's missing
     an eye.
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Seems it was mechanical. At least it got its eye back.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1878708872, guid: a4da952ec58fb684aba83ae20d8af2a9, type: 3}
   highlightSprite: {fileID: -532631217, guid: a4da952ec58fb684aba83ae20d8af2a9, type: 3}
   altSprite1: {fileID: -2143115785, guid: a4da952ec58fb684aba83ae20d8af2a9, type: 3}
@@ -4689,12 +4689,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 846675029, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -588131242, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -5476,12 +5476,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1271207336, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -2062080122, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -5765,12 +5765,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A green, healthy looking snack.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1846928265, guid: 471cc604b68dc50438127689d9b4b53e, type: 3}
   highlightSprite: {fileID: -1748355503, guid: 471cc604b68dc50438127689d9b4b53e, type: 3}
   altSprite1: {fileID: 1846928265, guid: 471cc604b68dc50438127689d9b4b53e, type: 3}
@@ -6024,12 +6024,12 @@ MonoBehaviour:
   - 
   - Do you want to use the boltcutters on this lock?
   - Do you want to use the coathanger to lockpick this lock?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A purple lock.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -2125995572, guid: dcf564576884d254c954ec50d0208f0d, type: 3}
   highlightSprite: {fileID: 137279573, guid: dcf564576884d254c954ec50d0208f0d, type: 3}
   altSprite1: {fileID: 0}
@@ -6643,12 +6643,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -6733,12 +6733,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -6940,13 +6940,13 @@ MonoBehaviour:
     of impressed
   timeText:
   - Do you want to use the butterfly knife?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "\u201CDang\u2026 I lost the only flashlight we had. I think the last
     place I had it was in the lounge\u2026\u201D"
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1951788034, guid: bf36c3fa183e5a14fb2999b3f3df33a5, type: 3}
   highlightSprite: {fileID: 740306675, guid: bf36c3fa183e5a14fb2999b3f3df33a5, type: 3}
   altSprite1: {fileID: 0}
@@ -7240,12 +7240,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -7440,12 +7440,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A butterfly knife. Could be good if I need to cut something.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2113913130, guid: cafcee04caeed2548aaf86afd1da5963, type: 3}
   highlightSprite: {fileID: 217662859, guid: cafcee04caeed2548aaf86afd1da5963, type: 3}
   altSprite1: {fileID: 2113913130, guid: cafcee04caeed2548aaf86afd1da5963, type: 3}
@@ -7654,12 +7654,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 21300000, guid: ecc8812a06f83ea4bb3e4ed9bc6990d1, type: 3}
   highlightSprite: {fileID: 21300000, guid: ecc8812a06f83ea4bb3e4ed9bc6990d1, type: 3}
   altSprite1: {fileID: 21300000, guid: ecc8812a06f83ea4bb3e4ed9bc6990d1, type: 3}
@@ -8115,12 +8115,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 'A taxidermy boar head. '
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1185396618, guid: 7ff058e716abaea47bd9f0b0eafc9a47, type: 3}
   highlightSprite: {fileID: -2076579371, guid: 7ff058e716abaea47bd9f0b0eafc9a47, type: 3}
   altSprite1: {fileID: 0}
@@ -8250,12 +8250,12 @@ MonoBehaviour:
   - Do you want to use the butterfly knife?
   - Do you want to use this crinkled dollar bill?
   - Do you want to use the hammer to break open the vending machine?
+  disableTimeLock: 1
+  disableTimeLockTime: 0
   itemDesc: A vending machine. Looking closer, there seems to be eyeball in there!
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Got everything I needed out of here.
-  disableTimeLock: 1
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2068948189, guid: 58cebbb44e74bbf4d93384f7c627b05c, type: 3}
   highlightSprite: {fileID: -1634964913, guid: 58cebbb44e74bbf4d93384f7c627b05c, type: 3}
   altSprite1: {fileID: -642730735, guid: 229cbebc584372b47b4fe2d34bb51bcb, type: 3}
@@ -8606,12 +8606,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1311791234, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -1409852953, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -8878,13 +8878,13 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: It's too dark to see anything. I better find something to light this
     up with.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -9648,12 +9648,12 @@ MonoBehaviour:
   - Bash the locker open with the hammer?
   - Slash the locker open with the hatchet?
   - Do you want to use the butterfky knife?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: This locker's Jammed shut. What could be in here?
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Managed to pry it open.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2058338222, guid: 3344a3af2f5c0c54ea446702f2c1ee8e, type: 3}
   highlightSprite: {fileID: -132606945, guid: 3344a3af2f5c0c54ea446702f2c1ee8e, type: 3}
   altSprite1: {fileID: 1178685855, guid: 3344a3af2f5c0c54ea446702f2c1ee8e, type: 3}
@@ -9925,12 +9925,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A pair of tongs, good for extending my grip.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1292928020, guid: bf862f39441f9804daeaba78d53d7ec7, type: 3}
   highlightSprite: {fileID: -867584579, guid: bf862f39441f9804daeaba78d53d7ec7, type: 3}
   altSprite1: {fileID: -1292928020, guid: bf862f39441f9804daeaba78d53d7ec7, type: 3}
@@ -10139,13 +10139,13 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A locker that has a passageway inside it. Actors must use it to disctreetly
     travel between rooms.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 812125516, guid: 519fb718b02075f419af387e603b3ad7, type: 3}
   highlightSprite: {fileID: -767220886, guid: 519fb718b02075f419af387e603b3ad7, type: 3}
   altSprite1: {fileID: 903590207, guid: 519fb718b02075f419af387e603b3ad7, type: 3}
@@ -10325,12 +10325,12 @@ MonoBehaviour:
   - 
   timeText:
   - Do you want to swap the heads around?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermy deer head. Looks heavy.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -914139331, guid: deda486c42380924a8c580a993f18a77, type: 3}
   highlightSprite: {fileID: -42327806, guid: deda486c42380924a8c580a993f18a77, type: 3}
   altSprite1: {fileID: 0}
@@ -10794,12 +10794,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -11232,12 +11232,12 @@ MonoBehaviour:
   - 
   timeText:
   - Do you want to swap the heads around?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermy boar head. Looks heavy.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1185396618, guid: 7ff058e716abaea47bd9f0b0eafc9a47, type: 3}
   highlightSprite: {fileID: -2076579371, guid: 7ff058e716abaea47bd9f0b0eafc9a47, type: 3}
   altSprite1: {fileID: 0}
@@ -11804,12 +11804,12 @@ MonoBehaviour:
   resultsText:
   - 
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1351656195, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   highlightSprite: {fileID: 679927630, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   altSprite1: {fileID: 0}
@@ -12192,12 +12192,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Locker with a number 2 plaque.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 137076939, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
   highlightSprite: {fileID: -39248358, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
   altSprite1: {fileID: -858309015, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
@@ -12789,12 +12789,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A bedside table. Maybe there's something in its drawer?
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1356515274, guid: c1d0cbe5ad5b8844389aaea90e99e9da, type: 3}
   highlightSprite: {fileID: 347611310, guid: c1d0cbe5ad5b8844389aaea90e99e9da, type: 3}
   altSprite1: {fileID: -1356515274, guid: c1d0cbe5ad5b8844389aaea90e99e9da, type: 3}
@@ -13645,12 +13645,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A bloody machete. Looks like the murder weapon.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 305989326, guid: 464300b8eb0b8934a912419374c3c7be, type: 3}
   highlightSprite: {fileID: -2056479922, guid: 464300b8eb0b8934a912419374c3c7be, type: 3}
   altSprite1: {fileID: 305989326, guid: 464300b8eb0b8934a912419374c3c7be, type: 3}
@@ -13887,12 +13887,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Bolt cutters. Should be quite useful.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 385842418, guid: 368ddacc825efe04aa383547fdf3d77c, type: 3}
   highlightSprite: {fileID: 1656289242, guid: 368ddacc825efe04aa383547fdf3d77c, type: 3}
   altSprite1: {fileID: 0}
@@ -14053,12 +14053,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A wire coat hanger.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -404863784, guid: 09d3b981bb248504391485eef6db6f22, type: 3}
   highlightSprite: {fileID: -112722043, guid: 09d3b981bb248504391485eef6db6f22, type: 3}
   altSprite1: {fileID: 0}
@@ -14273,12 +14273,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A bed that scare actors probably hid under to scare people.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2136040392, guid: 7a2ac81156ad66f47ba5df556a9ed512, type: 3}
   highlightSprite: {fileID: 480893558, guid: 7a2ac81156ad66f47ba5df556a9ed512, type: 3}
   altSprite1: {fileID: 2136040392, guid: 7a2ac81156ad66f47ba5df556a9ed512, type: 3}
@@ -15134,7 +15134,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1840529623}
         m_TargetAssemblyTypeName: PauseMenu, Assembly-CSharp
         m_MethodName: Resume
         m_Mode: 1
@@ -15243,12 +15243,12 @@ MonoBehaviour:
   resultsText: []
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -15912,12 +15912,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -244954682, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: 1216510475, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -16172,12 +16172,12 @@ MonoBehaviour:
     the knife for a bit and accidentally waste 5 minutes.
   timeText:
   - Would you like to use the butterfly knife to open the box?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A box.. I could use something to open it up
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 21300000, guid: 401339f75295eb6489c2c4020785fef1, type: 3}
   highlightSprite: {fileID: 21300000, guid: 3a7c8ed027ec3eb47b44f3c6ebf9c2ac, type: 3}
   altSprite1: {fileID: 21300000, guid: 401339f75295eb6489c2c4020785fef1, type: 3}
@@ -16555,12 +16555,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -320910802, guid: 0b6ea9ab209f02344987d0f1a9188b54, type: 3}
   highlightSprite: {fileID: 480881303, guid: 0b6ea9ab209f02344987d0f1a9188b54, type: 3}
   altSprite1: {fileID: 1865439687, guid: 0b6ea9ab209f02344987d0f1a9188b54, type: 3}
@@ -16760,12 +16760,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 486002506, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -1093250227, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -16939,13 +16939,13 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A note written by the convicted employee. This should prove they had
     motive to kill.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1406624849, guid: e49d5367ba1c7c544b6d996f92460247, type: 3}
   highlightSprite: {fileID: 1808973964, guid: e49d5367ba1c7c544b6d996f92460247, type: 3}
   altSprite1: {fileID: -1559828744, guid: e49d5367ba1c7c544b6d996f92460247, type: 3}
@@ -18007,12 +18007,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Reset
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -18390,12 +18390,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A wardrobe. What could be inside?
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1081615174, guid: 30a9768d9469d684585feb9da2cd8503, type: 3}
   highlightSprite: {fileID: -588457337, guid: 30a9768d9469d684585feb9da2cd8503, type: 3}
   altSprite1: {fileID: -588457337, guid: 30a9768d9469d684585feb9da2cd8503, type: 3}
@@ -18734,12 +18734,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -18919,12 +18919,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Locker with a number 4 plaque.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -320910802, guid: 0b6ea9ab209f02344987d0f1a9188b54, type: 3}
   highlightSprite: {fileID: 480881303, guid: 0b6ea9ab209f02344987d0f1a9188b54, type: 3}
   altSprite1: {fileID: 1865439687, guid: 0b6ea9ab209f02344987d0f1a9188b54, type: 3}
@@ -19876,12 +19876,12 @@ MonoBehaviour:
   resultsText:
   - 
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -160084016, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   highlightSprite: {fileID: 656901053, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   altSprite1: {fileID: 0}
@@ -20327,12 +20327,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 137076939, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
   highlightSprite: {fileID: -39248358, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
   altSprite1: {fileID: -858309015, guid: 2434c1511252aba4692942e452dc0dc1, type: 3}
@@ -20645,12 +20645,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 0}
@@ -21291,12 +21291,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Confirm
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -21882,12 +21882,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A crinkled dollar bill.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -589509246, guid: 125f92cfac91fba468835198c1d59843, type: 3}
   highlightSprite: {fileID: -1572365761, guid: 125f92cfac91fba468835198c1d59843, type: 3}
   altSprite1: {fileID: 709392081, guid: 125f92cfac91fba468835198c1d59843, type: 3}
@@ -22481,12 +22481,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -22832,12 +22832,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2058338222, guid: 3344a3af2f5c0c54ea446702f2c1ee8e, type: 3}
   highlightSprite: {fileID: -132606945, guid: 3344a3af2f5c0c54ea446702f2c1ee8e, type: 3}
   altSprite1: {fileID: 1178685855, guid: 3344a3af2f5c0c54ea446702f2c1ee8e, type: 3}
@@ -23196,12 +23196,12 @@ MonoBehaviour:
   resultsText: []
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -23718,12 +23718,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1285296298, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: 2055946395, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -23969,13 +23969,13 @@ MonoBehaviour:
   - Do you want to use the tongs to reach into the fireplace?
   - Do you want to use the hanger to reach into the fireplace?
   - Do you want to use the butterfly knife?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A broken fireplace cover. I think I see some hair behind it, but I can't
     reach with the sharp glass in the way.
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Doesn't seem like there's anything else here.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 738562567, guid: afd3ef6625474b4429c6d0f6df8c0713, type: 3}
   highlightSprite: {fileID: 1837095482, guid: afd3ef6625474b4429c6d0f6df8c0713, type: 3}
   altSprite1: {fileID: 0}
@@ -24557,12 +24557,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -24786,12 +24786,12 @@ MonoBehaviour:
   resultsText:
   - 
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1462456764, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   highlightSprite: {fileID: -1342935918, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   altSprite1: {fileID: 0}
@@ -25093,12 +25093,12 @@ MonoBehaviour:
   timeText:
   - 
   - Do you want to use the butterfly knife?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A heavy duty safe. I'll have to find a code to open it.
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Got the money, nothing left here.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1614871090, guid: 86ed18f9fcb81b24b951162528dedc2c, type: 3}
   highlightSprite: {fileID: 947192633, guid: 86ed18f9fcb81b24b951162528dedc2c, type: 3}
   altSprite1: {fileID: -58800814, guid: 86ed18f9fcb81b24b951162528dedc2c, type: 3}
@@ -25616,13 +25616,13 @@ MonoBehaviour:
   - 
   timeText:
   - Rearrange the heavy books?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: These books are unnaturally heavy. Maybe they can help me open the bookshelf's
     compartment?
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -898135415, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
   highlightSprite: {fileID: -1767711905, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
   altSprite1: {fileID: 1876734663, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
@@ -26410,12 +26410,12 @@ MonoBehaviour:
   - Try to smash the chain with the hammer?
   - Do you want to use the hatchet to break open the trapdoor?
   - 'Do you want to use the butterfly knife? '
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A trapdoor. Probably has some useful equipment in there.
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Nothing left in here it seems.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1728464144, guid: 9e35a165f3726d04ea2e3f68e9831f7c, type: 3}
   highlightSprite: {fileID: 1586207677, guid: 9e35a165f3726d04ea2e3f68e9831f7c, type: 3}
   altSprite1: {fileID: 1621314773, guid: 9e35a165f3726d04ea2e3f68e9831f7c, type: 3}
@@ -26979,12 +26979,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A sticky note with a safe code written on it. It is "9548".
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -68712848, guid: 45c06b1a99b635a4cb5115869314ec74, type: 3}
   highlightSprite: {fileID: -940497689, guid: 45c06b1a99b635a4cb5115869314ec74, type: 3}
   altSprite1: {fileID: -68712848, guid: 45c06b1a99b635a4cb5115869314ec74, type: 3}
@@ -27210,12 +27210,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1565844214, guid: 90d358cf6d373154d842d8a342d4e0f1, type: 3}
   highlightSprite: {fileID: -1565844214, guid: 90d358cf6d373154d842d8a342d4e0f1, type: 3}
   altSprite1: {fileID: 1253732185, guid: 90d358cf6d373154d842d8a342d4e0f1, type: 3}
@@ -27456,12 +27456,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A fireplace cover. I should check it closer for potential evidence.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 738562567, guid: afd3ef6625474b4429c6d0f6df8c0713, type: 3}
   highlightSprite: {fileID: 1837095482, guid: afd3ef6625474b4429c6d0f6df8c0713, type: 3}
   altSprite1: {fileID: 0}
@@ -28669,12 +28669,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -721505749, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: 1807858139, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -28959,12 +28959,12 @@ MonoBehaviour:
   - Would you like to use the hammer to break open the bottle?
   - Would you like to use the crowbar to smash open the bottle?
   - Do you want to use the butterfly knife?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A ship in a bottle. Looking closer, there's a key inside as well!
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Poor ship, but I needed that key.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1113923762, guid: 3d9a83293923cf446942710c41054009, type: 3}
   highlightSprite: {fileID: -274231322, guid: 3d9a83293923cf446942710c41054009, type: 3}
   altSprite1: {fileID: 1705473089, guid: 3d9a83293923cf446942710c41054009, type: 3}
@@ -29520,12 +29520,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -894592820, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -3120072, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -29759,12 +29759,12 @@ MonoBehaviour:
     the knife for a bit and accidentally waste 5 minutes.
   timeText:
   - Would you like to use the butterfly knife to open the box?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A box.. I can use something to open it
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 21300000, guid: bba00730324561a46a68b6ee34851444, type: 3}
   highlightSprite: {fileID: 21300000, guid: 68c89fb1a03914c478c7609edbe57cce, type: 3}
   altSprite1: {fileID: 21300000, guid: bba00730324561a46a68b6ee34851444, type: 3}
@@ -30086,13 +30086,13 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermied bear, or maybe an animatronic. Either way, I should get
     a closer look.
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Seems it was mechanical. At least it got its eye back.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 722861064, guid: 876d39aa744209e42be265dbd568256a, type: 3}
   highlightSprite: {fileID: -1586789724, guid: 876d39aa744209e42be265dbd568256a, type: 3}
   altSprite1: {fileID: 722861064, guid: 876d39aa744209e42be265dbd568256a, type: 3}
@@ -30650,12 +30650,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1610900424, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: 1843694185, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -31235,12 +31235,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Too dark to see under here. I should find something to light it up first.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1627832334, guid: bee21f5108864344ab054f4bca6d70d7, type: 3}
   highlightSprite: {fileID: -992871721, guid: bee21f5108864344ab054f4bca6d70d7, type: 3}
   altSprite1: {fileID: 400364628, guid: bee21f5108864344ab054f4bca6d70d7, type: 3}
@@ -31385,12 +31385,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2003799895, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -1331406931, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -31572,13 +31572,13 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A tape of that night's security footage. This should prove the employee
     was here.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1268794702, guid: 11eb2511b642ed2409520d122e9e3751, type: 3}
   highlightSprite: {fileID: -1283442153, guid: 11eb2511b642ed2409520d122e9e3751, type: 3}
   altSprite1: {fileID: 0}
@@ -31714,12 +31714,12 @@ MonoBehaviour:
   - "\u201CHaa.. 5 hrs left on my shift\u2026\u201D"
   timeText:
   - Do you want to talk to the cop?
+  disableTimeLock: 1
+  disableTimeLockTime: 5
   itemDesc: This cop looks like a shriveled husk...
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 1
-  disableTimeLockTime: 5
   itemSprite: {fileID: 21300000, guid: 77bde5ff8f9e5d2488056400b8a0800e, type: 3}
   highlightSprite: {fileID: 21300000, guid: ccea0c3d4ae2ffb4aa6fce75c5ea151a, type: 3}
   altSprite1: {fileID: 0}
@@ -31913,13 +31913,13 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: Seems to be a path back to the lounge. Actors must use this to travel
     between rooms.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1178774008, guid: 0906338abf85ac249b174cac5e59a860, type: 3}
   highlightSprite: {fileID: -1204791525, guid: 0906338abf85ac249b174cac5e59a860, type: 3}
   altSprite1: {fileID: 0}
@@ -32587,12 +32587,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1460204604, guid: b1fee48c1a01cb0469881b768982bb0c, type: 3}
   highlightSprite: {fileID: -704310105, guid: b1fee48c1a01cb0469881b768982bb0c, type: 3}
   altSprite1: {fileID: 1460204604, guid: b1fee48c1a01cb0469881b768982bb0c, type: 3}
@@ -32887,12 +32887,12 @@ MonoBehaviour:
   resultsText:
   - 
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1310447629, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   highlightSprite: {fileID: 1804057728, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   altSprite1: {fileID: 0}
@@ -32978,12 +32978,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -33471,12 +33471,12 @@ MonoBehaviour:
   resultsText:
   - 
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 60252829, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   highlightSprite: {fileID: 348166327, guid: ebc864984bda0544b8da9ebb1dbc6827, type: 3}
   altSprite1: {fileID: 0}
@@ -33695,12 +33695,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A bookshelf with a locked compartment on the front.
   itemChangesDesc: 1
   usingItemChangeDesc: 0
   itemUseChangeDesc: Looks like I got everything I needed from here.
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -898135415, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
   highlightSprite: {fileID: -1767711905, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
   altSprite1: {fileID: 1876734663, guid: 3bdcf32e529f1ad43a119708149043b0, type: 3}
@@ -34129,12 +34129,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -36141,12 +36141,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermy wolf head.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -453902948, guid: 913db77244f8f2f4d9b94251572ca65e, type: 3}
   highlightSprite: {fileID: -179293386, guid: 913db77244f8f2f4d9b94251572ca65e, type: 3}
   altSprite1: {fileID: 0}
@@ -36752,12 +36752,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -37233,12 +37233,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -2027564843, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: 923661206, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -37570,12 +37570,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1421631221, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   highlightSprite: {fileID: -1113135716, guid: ca2797160a63f864b9aa820cd2bf0cf6, type: 3}
   altSprite1: {fileID: 0}
@@ -38163,12 +38163,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A pink book. The diamond on it is a shape with four points.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -2019829017, guid: d047df0d1a11e6a44b61ef92a8e9deb9, type: 3}
   highlightSprite: {fileID: 2069189252, guid: d047df0d1a11e6a44b61ef92a8e9deb9, type: 3}
   altSprite1: {fileID: -2019829017, guid: d047df0d1a11e6a44b61ef92a8e9deb9, type: 3}
@@ -38469,12 +38469,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -38924,12 +38924,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A chest. There's a bit of blood leaking out.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1577232116, guid: 5393563cd7c458b4089c462cba4a1bf3, type: 3}
   highlightSprite: {fileID: -1031243056, guid: 5393563cd7c458b4089c462cba4a1bf3, type: 3}
   altSprite1: {fileID: 594882530, guid: 5393563cd7c458b4089c462cba4a1bf3, type: 3}
@@ -39211,12 +39211,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A wardrobe. What could be inside?
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 233914371, guid: 8a933977fd786a044af75e018cb259da, type: 3}
   highlightSprite: {fileID: 1569536268, guid: 8a933977fd786a044af75e018cb259da, type: 3}
   altSprite1: {fileID: 233914371, guid: 8a933977fd786a044af75e018cb259da, type: 3}
@@ -39521,12 +39521,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 812125516, guid: 519fb718b02075f419af387e603b3ad7, type: 3}
   highlightSprite: {fileID: -1006257401, guid: 519fb718b02075f419af387e603b3ad7, type: 3}
   altSprite1: {fileID: 903590207, guid: 519fb718b02075f419af387e603b3ad7, type: 3}
@@ -39786,12 +39786,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A hammer. May be able to bash open something.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 352450912, guid: 2d272e77bbed72d4394b479fe2e9d91f, type: 3}
   highlightSprite: {fileID: 2127960050, guid: 2d272e77bbed72d4394b479fe2e9d91f, type: 3}
   altSprite1: {fileID: 352450912, guid: 2d272e77bbed72d4394b479fe2e9d91f, type: 3}
@@ -40452,12 +40452,12 @@ MonoBehaviour:
   - 
   timeText:
   - Do you want to swap the heads around?
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A taxidermy wolf head. Looks heavy.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -453902948, guid: 913db77244f8f2f4d9b94251572ca65e, type: 3}
   highlightSprite: {fileID: -179293386, guid: 913db77244f8f2f4d9b94251572ca65e, type: 3}
   altSprite1: {fileID: 0}
@@ -41347,12 +41347,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -41530,12 +41530,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 2068948189, guid: 58cebbb44e74bbf4d93384f7c627b05c, type: 3}
   highlightSprite: {fileID: -1634964913, guid: 58cebbb44e74bbf4d93384f7c627b05c, type: 3}
   altSprite1: {fileID: -642730735, guid: 229cbebc584372b47b4fe2d34bb51bcb, type: 3}
