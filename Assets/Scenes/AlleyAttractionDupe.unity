@@ -2767,12 +2767,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -2861,6 +2861,135 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 394837680}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &395981153
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 395981154}
+  - component: {fileID: 395981155}
+  m_Layer: 0
+  m_Name: BGMManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &395981154
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 395981153}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1840529611}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &395981155
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 395981153}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &399228804
 GameObject:
   m_ObjectHideFlags: 0
@@ -2980,12 +3109,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "The door won\u2019t budge. Gotta find another way in."
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1731815651, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   highlightSprite: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   altSprite1: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
@@ -3940,12 +4069,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -4367,20 +4496,21 @@ MonoBehaviour:
   - You unlock the door.              (Click door to enter)
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "This door\u2019s just locked. Is there a key around?"
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1762484257, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   highlightSprite: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   altSprite1: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   altSprite2: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529619}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -4984,12 +5114,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -5755,12 +5885,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -6624,7 +6754,7 @@ MonoBehaviour:
   itemUseLock: 0
   inPrompt: 0
   inGame: 0
-  itemUseSoundController: {fileID: 0}
+  itemUseSoundController: {fileID: 1840529621}
   itemNeeded: {fileID: 0}
   cursorState: 0
 --- !u!4 &736103774
@@ -6849,12 +6979,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -7094,12 +7224,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -7351,21 +7481,22 @@ MonoBehaviour:
     items to use them)
   timeText:
   - You are about to dig through the trash.
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "I\u2019d rather not, but I could probably find something useful in here.
     It\u2019ll take me a bit though. "
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -124036167, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
   highlightSprite: {fileID: -2124162544, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
   altSprite1: {fileID: -2124162544, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
   altSprite2: {fileID: -2124162544, guid: c35e5cb75758a73449c6d7a38d729d5e, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
-  itemUseSounds: []
+  audioSource: {fileID: 1840529619}
+  interactSound: {fileID: 8300000, guid: 0f7e6add7c0c578449faafa3a66c8722, type: 3}
+  itemUseSounds:
+  - {fileID: 8300000, guid: 0f7e6add7c0c578449faafa3a66c8722, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -8223,12 +8354,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -8829,18 +8960,18 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A big dumpster. I should probably take a closer look.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 193620687, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
   highlightSprite: {fileID: 461018611, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
   altSprite1: {fileID: 461018611, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
   altSprite2: {fileID: 461018611, guid: 6152c6f07ea3ba54f886da12cb15abca, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529619}
   interactSound: {fileID: 0}
   itemUseSounds: []
   hardEvidenceImage: {fileID: 0}
@@ -9140,21 +9271,23 @@ MonoBehaviour:
   timeText:
   - 'There is a key attached to the rock, will you try to take it off? '
   - 'There is a key attached to the rock, will you try to take it off? '
+  disableTimeLock: 1
+  disableTimeLockTime: 0
   itemDesc: "This rock\u2019s plastic. Looking closer, there\u2019s a key stuck to
     the underside!"
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 1
-  disableTimeLockTime: 0
   itemSprite: {fileID: -316340405, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   highlightSprite: {fileID: 1864126737, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   altSprite1: {fileID: 969851866, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   altSprite2: {fileID: -1322642489, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529619}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 0}
+  - {fileID: 8300000, guid: 78b17560113340c4fb53b91a87d9827c, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -9722,12 +9855,12 @@ MonoBehaviour:
   - You unlock the door.              (Click door to enter)
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "This door\u2019s just locked. Is there a key around?"
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1762484257, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   highlightSprite: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
   altSprite1: {fileID: 643532932, guid: e6ab65e6b6f7c1844950f6638a41bb4a, type: 3}
@@ -10380,12 +10513,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -11046,12 +11179,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -11743,12 +11876,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -12265,12 +12398,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -13020,12 +13153,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -662590391, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   highlightSprite: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
   altSprite1: {fileID: 422315372, guid: c5fbab67acc317f42bbbc5349b432c51, type: 3}
@@ -13822,12 +13955,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: 
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 0}
   highlightSprite: {fileID: 0}
   altSprite1: {fileID: 0}
@@ -14128,6 +14261,7 @@ GameObject:
   - component: {fileID: 1840529618}
   - component: {fileID: 1840529619}
   - component: {fileID: 1840529620}
+  - component: {fileID: 1840529621}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -14206,7 +14340,8 @@ Transform:
   m_LocalPosition: {x: 58.402252, y: 11.539778, z: 34.52331}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 395981154}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1840529612
@@ -14497,6 +14632,19 @@ MonoBehaviour:
   endSentenceWaitTime: 0.5
   commaWaitTime: 0.25
   enterCharacter: 2701000027010000ab010000ab010000
+--- !u!114 &1840529621
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1840529608}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b40e18818d09a664aacb6feada1b5b9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemUseSoundController
+  mainAudioSource: {fileID: 1840529619}
 --- !u!1 &1862210747
 GameObject:
   m_ObjectHideFlags: 0
@@ -14782,12 +14930,12 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "The door won\u2019t budge. Gotta find another way in."
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -1731815651, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   highlightSprite: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
   altSprite1: {fileID: 1196141505, guid: f237e1be581d33c4abc87206450bcf10, type: 3}
@@ -15783,13 +15931,13 @@ MonoBehaviour:
   - 
   timeText:
   - 
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: "This rock\u2019s plastic. Looking closer, there\u2019s a key stuck to
     the underside!"
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: -2127731599, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   highlightSprite: {fileID: 503531864, guid: 19cc7e1e32c10374da702bc983848460, type: 3}
   altSprite1: {fileID: 503531864, guid: 19cc7e1e32c10374da702bc983848460, type: 3}

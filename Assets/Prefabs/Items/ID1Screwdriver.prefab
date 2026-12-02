@@ -37,7 +37,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -350, y: 250}
+  m_AnchoredPosition: {x: -355, y: 260}
   m_SizeDelta: {x: 40, y: 86}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1662121843347185288
@@ -101,11 +101,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A rusted screwdriver
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
   itemSprite: {fileID: 149369902, guid: de84dacdf9adf8648b2546999beba0b3, type: 3}
   highlightSprite: {fileID: 437659398, guid: de84dacdf9adf8648b2546999beba0b3, type: 3}
   altSprite1: {fileID: 0}
