@@ -7,6 +7,7 @@
 //
 // Summary : Handles all player input, and changes the cursor state
 *****************************************************************************/
+using System.Collections;
 using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -30,6 +31,7 @@ public class PlayerInteract : MonoBehaviour
     public bool inGame;
 
     [SerializeField] private ItemUseSoundController itemUseSoundController;
+    [SerializeField] private ItemNeeded itemNeeded;
     /// <summary>
     /// The current state of the players cursor
     /// </summary>
@@ -182,8 +184,19 @@ public class PlayerInteract : MonoBehaviour
                         hoverItem.GetComponent<ItemNeeded>().ItemUsage(_currentItem);
                         if (_hoverItem.GetComponent<ObjectProperties>().givesPrompt)
                         {
-                            GetComponent<TextPrompts>().ShowPrompt(_hoverItem.GetComponent<ObjectProperties>()
-                                .resultsText[itemIndex]);
+                            if (_hoverItem.GetComponent<ItemNeeded>().animationPlaying)
+                            {
+                                SetInGame(false);
+                                SetInPrompt(true);
+                                StartCoroutine(WaitKnifeAnim(_hoverItem.GetComponent<ItemNeeded>(),
+                                    _hoverItem, itemIndex));
+                            }
+                            else
+                            {
+                                GetComponent<TextPrompts>().ShowPrompt(_hoverItem.GetComponent<ObjectProperties>()
+                                    .resultsText[itemIndex]);
+                            }
+
                             if(hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
                                 hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex] != null)
                             {
@@ -198,6 +211,17 @@ public class PlayerInteract : MonoBehaviour
         
 
     }
+
+    private IEnumerator WaitKnifeAnim(ItemNeeded itemNeeded, GameObject hoverItem, int itemIndex)
+    {
+        while (itemNeeded.animationPlaying)
+        {
+            yield return new WaitForSeconds(0.1f);
+        }
+        GetComponent<TextPrompts>().ShowPrompt(hoverItem.GetComponent<ObjectProperties>()
+            .resultsText[itemIndex]);
+    }
+
     /// <summary>
     /// Performs objects interaction, when interacted with
     /// </summary>
