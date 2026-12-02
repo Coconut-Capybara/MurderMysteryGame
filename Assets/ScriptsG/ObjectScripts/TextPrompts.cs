@@ -54,5 +54,7 @@ public class TextPrompts : MonoBehaviour
         }
         GameObject.FindFirstObjectByType<PlayerInteract>().SetInPrompt(false);  
         promptText.text = " ";
+        this.gameObject.GetComponent<PlayerInteract>().SetInGame(true);
+        this.gameObject.GetComponent<PlayerInteract>().SetInPrompt(false);
     }
 }

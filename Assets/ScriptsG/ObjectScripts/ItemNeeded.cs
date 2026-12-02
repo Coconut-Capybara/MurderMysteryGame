@@ -8,8 +8,10 @@
 // Summary : Put this on objects intended to have inventory items used on
 *****************************************************************************/
 using System.Collections;
+using System.Runtime.CompilerServices;
 using Unity.Cinemachine;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class ItemNeeded : MonoBehaviour
 {
@@ -40,6 +42,13 @@ public class ItemNeeded : MonoBehaviour
     [SerializeField] private GameObject hardEvidenceGO;
 
     [SerializeField] private bool changesItemDesc;
+
+    [SerializeField] private GameObject knifePanel;
+    [SerializeField] private float knifeAnimLength;
+
+    public bool animationPlaying;
+
+
     /// <summary>
     /// Base function for item interaction
     /// </summary>
@@ -48,6 +57,10 @@ public class ItemNeeded : MonoBehaviour
     {
         for (int i = 0; i < itemNeeded.Length; i++)
         {
+            if (currentItem.gameObject.name.Contains("Butterfly"))
+            {
+                StartCoroutine(ButterflyKnifeMLG());
+            }
             if (currentItem.GetComponent<InventoryItemScript>().GetItemId() ==
                 itemNeeded[i].GetComponent<InventoryItemScript>().GetItemId())
             {
@@ -167,5 +180,22 @@ public class ItemNeeded : MonoBehaviour
             }
         }
         return valid;
+    }
+
+    public IEnumerator ButterflyKnifeMLG()
+    {
+        animationPlaying = true;
+        knifePanel.gameObject.SetActive(true);
+        knifeAnimLength = 1.35f;
+        while (animationPlaying)
+        {
+            for(int i = 0; i < 1 ;i++)
+            {
+                yield return new WaitForSeconds(knifeAnimLength);
+            }
+            knifePanel.gameObject.SetActive(false);
+            animationPlaying = false;
+
+        }
     }
 }
