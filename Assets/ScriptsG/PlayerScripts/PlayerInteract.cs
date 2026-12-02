@@ -197,10 +197,16 @@ public class PlayerInteract : MonoBehaviour
                                     .resultsText[itemIndex]);
                             }
 
-                            if(hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
-                                hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex] != null)
+                            //if(hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
+                            //GetComponent<TextPrompts>().ShowPrompt(_hoverItem.GetComponent<ObjectProperties>()
+                            //    .resultsText[itemIndex]);
+                            if(_hoverItem.GetComponent<ObjectProperties>().itemUseSounds.Length > 0)
                             {
-                                itemUseSoundController.PlayItemSound(hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex]);
+                                if (hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
+                                hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex] != null)
+                                {
+                                    itemUseSoundController.PlayItemSound(hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex]);
+                                }
                             }
                             itemUseLock = false;
                         }

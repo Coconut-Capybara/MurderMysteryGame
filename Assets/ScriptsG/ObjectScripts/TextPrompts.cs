@@ -24,13 +24,16 @@ public class TextPrompts : MonoBehaviour
     /// <param name="_prompt"></param>
     public void ShowPrompt(string _prompt)
     {
-       GameObject.FindFirstObjectByType<PlayerInteract>().SetInPrompt(true);
-       promptPanel.SetActive(true); 
-       GameObject.FindFirstObjectByType<FollowPlayerCursor>().ResetCube();      
-       GameObject.FindFirstObjectByType<PlayerInteract>().cursorState = PlayerInteract.CursorState.None;
-        if (GameObject.FindFirstObjectByType<PlayerInteract>().GetInPrompt())
+       if(_prompt.Length > 0)
         {
-            promptTextCO = StartCoroutine(ShowText(_prompt));
+            GameObject.FindFirstObjectByType<PlayerInteract>().SetInPrompt(true);
+            promptPanel.SetActive(true);
+            GameObject.FindFirstObjectByType<FollowPlayerCursor>().ResetCube();
+            GameObject.FindFirstObjectByType<PlayerInteract>().cursorState = PlayerInteract.CursorState.None;
+            if (GameObject.FindFirstObjectByType<PlayerInteract>().GetInPrompt())
+            {
+                promptTextCO = StartCoroutine(ShowText(_prompt));
+            }
         }
     }
     private IEnumerator ShowText(string _prompt)
