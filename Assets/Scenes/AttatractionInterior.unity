@@ -8232,7 +8232,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 407114891}
-  isInteractable: 1
+  isInteractable: 0
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
@@ -39413,7 +39413,7 @@ Light:
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 562.55
   m_Range: 44.78037
-  m_SpotAngle: 95.93947
+  m_SpotAngle: 149.90718
   m_InnerSpotAngle: 48.82416
   m_CookieSize: 10
   m_Shadows:
