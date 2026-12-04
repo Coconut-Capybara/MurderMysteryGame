@@ -508,6 +508,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &7275884
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1536,6 +1537,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 1.35
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!1 &18061575
 GameObject:
   m_ObjectHideFlags: 0
@@ -1731,6 +1733,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &22617579
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4151,6 +4154,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!1 &167227847
 GameObject:
   m_ObjectHideFlags: 0
@@ -5997,6 +6001,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &318202960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7049,6 +7054,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!1 &368876347
 GameObject:
   m_ObjectHideFlags: 0
@@ -8219,6 +8225,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &407114894
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8855,6 +8862,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &428883819
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8894,7 +8902,8 @@ MonoBehaviour:
   usesAltSprites: 0
   audioSource: {fileID: 0}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 0}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -9619,6 +9628,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &454600095
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16148,6 +16158,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &787807736
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24023,6 +24034,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &1265145528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25068,6 +25080,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &1364660723
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25683,6 +25696,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
   book1: {fileID: 37265117}
   book2: {fileID: 922923885}
   bookShelf: {fileID: 1380806732}
@@ -26549,6 +26563,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!1 &1420381176
 GameObject:
   m_ObjectHideFlags: 0
@@ -29097,6 +29112,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!1 &1527123680
 GameObject:
   m_ObjectHideFlags: 0
@@ -29738,6 +29754,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &1563457457
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31215,6 +31232,7 @@ MonoBehaviour:
   knifePanel: {fileID: 1926563100}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
 --- !u!114 &1614846988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33029,6 +33047,7 @@ MonoBehaviour:
   knifePanel: {fileID: 0}
   knifeAnimLength: 0
   animationPlaying: 0
+  canBeDestroyed: 0
   key: {fileID: 0}
   objectProperties: {fileID: 0}
   itemUseTime: 0
@@ -34463,7 +34482,7 @@ MonoBehaviour:
   fadeSpeed: 0.01
   fadePivot: 0.1
   camAudioClip:
-  - {fileID: 8300000, guid: 0cb1c2745762cf64e8bebfa459775034, type: 3}
+  - {fileID: 8300000, guid: 293e0a5c9db54a641931a83e2a430827, type: 3}
   audioSourceCam: {fileID: 1840529627}
 --- !u!114 &1840529614
 MonoBehaviour:
@@ -34758,7 +34777,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 099575d4d4ec4994da7b9c52e0a06708, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GiveItemDebug
-  itemsOnStart: []
+  itemsOnStart:
+  - {fileID: 3043295151955953431, guid: 4d5ff387521a8f04cb7c6499b11c3631, type: 3}
+  - {fileID: 3043295151955953431, guid: 316c17a57a312ce4fbde9bd1d827ba4a, type: 3}
 --- !u!114 &1840529626
 MonoBehaviour:
   m_ObjectHideFlags: 0
