@@ -551,9 +551,9 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -1774,9 +1774,9 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -6040,9 +6040,9 @@ MonoBehaviour:
   audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
   itemUseSounds:
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
-  - {fileID: 8300000, guid: c70d84ab81270450ca59ba4554ce5a6d, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
+  - {fileID: 8300000, guid: 0424a5ad43dc08c44874caa813be3666, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -31920,7 +31920,7 @@ MonoBehaviour:
   timeText: []
   disableTimeLock: 0
   disableTimeLockTime: 0
-  itemDesc: Seems to be a path back to the lounge. Actors must use this to travel
+  itemDesc: Seems to be a path back to the breakroom. Actors must use this to travel
     between rooms.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
@@ -34775,8 +34775,8 @@ MonoBehaviour:
   playerInteract: {fileID: 1840529615}
   hardEvidencePanel: {fileID: 1157245646}
   hardEvidenceText: {fileID: 1261870433}
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: f3e3bdd5f576ca44990d0515ba86679d, type: 3}
 --- !u!82 &1840529627
 AudioSource:
   m_ObjectHideFlags: 0
