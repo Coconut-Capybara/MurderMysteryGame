@@ -13760,7 +13760,7 @@ MonoBehaviour:
   hardEvidencePanel: {fileID: 1157245646}
   hardEvidenceText: {fileID: 1261870433}
   audioSource: {fileID: 1840529627}
-  interactSound: {fileID: 8300000, guid: 9e08dad8719a7a646a1984f140501965, type: 3}
+  interactSound: {fileID: 8300000, guid: f3e3bdd5f576ca44990d0515ba86679d, type: 3}
 --- !u!1 &644194060
 GameObject:
   m_ObjectHideFlags: 0
@@ -17056,8 +17056,8 @@ MonoBehaviour:
   playerInteract: {fileID: 1840529615}
   hardEvidencePanel: {fileID: 1157245646}
   hardEvidenceText: {fileID: 1261870433}
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: f3e3bdd5f576ca44990d0515ba86679d, type: 3}
 --- !u!1001 &848034567
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24039,8 +24039,8 @@ MonoBehaviour:
   playerInteract: {fileID: 1840529615}
   hardEvidencePanel: {fileID: 1157245646}
   hardEvidenceText: {fileID: 1261870433}
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: f3e3bdd5f576ca44990d0515ba86679d, type: 3}
 --- !u!1 &1287568724
 GameObject:
   m_ObjectHideFlags: 0
@@ -31670,8 +31670,8 @@ MonoBehaviour:
   playerInteract: {fileID: 1840529615}
   hardEvidencePanel: {fileID: 1157245646}
   hardEvidenceText: {fileID: 1261870433}
-  audioSource: {fileID: 0}
-  interactSound: {fileID: 0}
+  audioSource: {fileID: 1840529627}
+  interactSound: {fileID: 8300000, guid: f3e3bdd5f576ca44990d0515ba86679d, type: 3}
 --- !u!1 &1638361154
 GameObject:
   m_ObjectHideFlags: 0
