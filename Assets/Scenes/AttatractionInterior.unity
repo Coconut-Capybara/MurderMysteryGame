@@ -525,17 +525,17 @@ MonoBehaviour:
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
-  givesPrompt: 0
+  givesPrompt: 1
   timeLock: 0
   isHardEvidence: 0
-  timeUsage: 00000000050000000a000000
+  timeUsage: 000000000a0000000f000000
   resultsText:
   - 
   - You were able to cut open the lock successfully. It was tougher than expected...
   - You were able to lockpick this lock. The hanger seems unusable now...
   timeText:
   - 
-  - Do you want to use the coathanger to lockpick this lock?
+  - Do you want to use the boltcutters to open this lock?
   - Do you want to use the coathanger to lockpick this lock?
   disableTimeLock: 0
   disableTimeLockTime: 0
@@ -1748,17 +1748,17 @@ MonoBehaviour:
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
-  givesPrompt: 0
+  givesPrompt: 1
   timeLock: 0
   isHardEvidence: 0
-  timeUsage: 00000000050000000a000000
+  timeUsage: 000000000a0000000f000000
   resultsText:
   - 
   - You were able to cut open the lock successfully. It was tougher than expected...
   - You were able to lockpick this lock. The hanger seems unusable now...
   timeText:
   - 
-  - Do you want to use the coathanger to lockpick this lock?
+  - Do you want to use the boltcutters to open this lock?
   - Do you want to use the coathanger to lockpick this lock?
   disableTimeLock: 0
   disableTimeLockTime: 0
@@ -6014,17 +6014,17 @@ MonoBehaviour:
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
-  givesPrompt: 0
+  givesPrompt: 1
   timeLock: 0
   isHardEvidence: 0
-  timeUsage: 00000000050000000a000000
+  timeUsage: 000000000a0000000f000000
   resultsText:
   - 
   - You were able to cut open the lock successfully. It was tougher than expected...
   - You were able to lockpick this lock. The hanger seems unusable now...
   timeText:
   - 
-  - Do you want to use the boltcutters on this lock?
+  - Do you want to use the boltcutters to open this lock?
   - Do you want to use the coathanger to lockpick this lock?
   disableTimeLock: 0
   disableTimeLockTime: 0
@@ -23959,7 +23959,7 @@ MonoBehaviour:
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
-  givesPrompt: 0
+  givesPrompt: 1
   timeLock: 0
   isHardEvidence: 0
   timeUsage: 050000000a00000005000000
