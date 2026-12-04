@@ -50,7 +50,7 @@ public class DoorScript : ItemNeeded
     /// checks if player is holding the correct key, unlocks door if so 
     /// </summary>
     /// <param name="currentItem"></param>
-    public override void ItemUsage(GameObject currentItem)
+    public override void ItemUsage(GameObject currentItem, GameObject hoverItem, int itemIndex)
     {
         if(GetItemNeeded().GetComponent<InventoryItemScript>().GetItemId() ==
             currentItem.GetComponent<InventoryItemScript>().GetItemId())

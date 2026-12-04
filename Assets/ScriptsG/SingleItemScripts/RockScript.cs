@@ -18,7 +18,7 @@ public class RockScript : ItemNeeded
     /// breaks the rock when the player used the screwdriver on it 
     /// </summary>
     /// <param name="currentItem"></param>
-    public override void ItemUsage(GameObject currentItem)
+    public override void ItemUsage(GameObject currentItem, GameObject hoverItem, int itemIndex)
     {
         if(currentItem.GetComponent<InventoryItemScript>().GetItemId() == 1)
         {
@@ -26,7 +26,7 @@ public class RockScript : ItemNeeded
             GetComponent<ObjectProperties>().timeLock = false;
             GetComponent<ObjectProperties>().givesPrompt = true;
             GetComponent<ObjectProperties>().itemDesc = "Nothing else on the rock as far as I can tell.";
-            ItemUseFunctionality(currentItem);
+            ItemUseFunctionality(currentItem, hoverItem, -1);
             //GameObject.FindFirstObjectByType<TextPrompts>().ShowPrompt(GetComponent<ObjectProperties>().prompt);
         }
         

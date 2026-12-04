@@ -53,7 +53,7 @@ public class ItemNeeded : MonoBehaviour
     /// Base function for item interaction
     /// </summary>
     /// <param name="currentItem"></param>
-    public virtual void ItemUsage(GameObject currentItem)
+    public virtual void ItemUsage(GameObject currentItem, GameObject hoverItem, int itemIndex)
     {
         for (int i = 0; i < itemNeeded.Length; i++)
         {
@@ -81,12 +81,12 @@ public class ItemNeeded : MonoBehaviour
                     }
                     else
                     {
-                        ItemUseFunctionality(currentItem);      
+                        ItemUseFunctionality(currentItem, hoverItem, -1);      
                     }
                 }
                 else
                 {
-                    ItemUseFunctionality(currentItem);
+                    ItemUseFunctionality(currentItem, hoverItem, -1);
                 }
                 
             }
@@ -100,8 +100,16 @@ public class ItemNeeded : MonoBehaviour
             Consume(currentItem);
         }
     }
-    public void ItemUseFunctionality(GameObject currentItem)
+    public void ItemUseFunctionality(GameObject currentItem, GameObject hoverItem, int itemIndex)
     {
+        if (itemIndex != -1)
+        {
+            if(hoverItem.gameObject.GetComponent<ObjectProperties>().itemUseSounds[itemIndex] != null)
+            {
+                AudioSource audioSource = GameObject.FindFirstObjectByType<Camera>()
+                    .gameObject.GetComponent<AudioSource>();
+            }
+        }
         if (currentItem.GetComponent<ObjectProperties>().consumable)
         {
             Consume(currentItem);

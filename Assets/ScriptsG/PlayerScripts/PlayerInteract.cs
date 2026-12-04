@@ -181,7 +181,7 @@ public class PlayerInteract : MonoBehaviour
                     
                     else
                     {
-                        hoverItem.GetComponent<ItemNeeded>().ItemUsage(_currentItem);
+                        hoverItem.GetComponent<ItemNeeded>().ItemUsage(_currentItem, _hoverItem, itemIndex);
                         if (_hoverItem.GetComponent<ObjectProperties>().givesPrompt)
                         {
                             if (_hoverItem.GetComponent<ItemNeeded>().animationPlaying)
@@ -200,14 +200,14 @@ public class PlayerInteract : MonoBehaviour
                             //if(hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
                             //GetComponent<TextPrompts>().ShowPrompt(_hoverItem.GetComponent<ObjectProperties>()
                             //    .resultsText[itemIndex]);
-                            if(_hoverItem.GetComponent<ObjectProperties>().itemUseSounds.Length > 0)
-                            {
-                                if (hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
-                                hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex] != null)
-                                {
-                                    itemUseSoundController.PlayItemSound(hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex]);
-                                }
-                            }
+                            //if(_hoverItem.GetComponent<ObjectProperties>().itemUseSounds.Length > 0)
+                            //{
+                                //if (hoverItem.GetComponent<ObjectProperties>().audioSource != null &&
+                                //hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex] != null)
+                                //{
+                                //    itemUseSoundController.PlayItemSound(hoverItem.GetComponent<ObjectProperties>().itemUseSounds[itemIndex]);
+                                //}
+                            //}
                             itemUseLock = false;
                         }
                     }
