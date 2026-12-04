@@ -37,7 +37,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -155, y: 250}
+  m_AnchoredPosition: {x: -220, y: 250}
   m_SizeDelta: {x: 69, y: 68}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1662121843347185288
@@ -71,12 +71,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
+  disableTimeLock: 0
+  disableTimeLockTime: 0
   itemDesc: A yummy looking snack called "Geek Jelly Bunches."
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
-  disableTimeLockTime: 0
   itemSprite: {fileID: 1695613093, guid: 5e120ed7a81701946b36494a4c319093, type: 3}
   highlightSprite: {fileID: 297039527, guid: 5e120ed7a81701946b36494a4c319093, type: 3}
   altSprite1: {fileID: 0}
