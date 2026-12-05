@@ -210,6 +210,7 @@ public class PlayerInteract : MonoBehaviour
                             }
                             itemUseLock = false;
                         }
+                        itemUseLock = false;
                     }
                 }
             }
