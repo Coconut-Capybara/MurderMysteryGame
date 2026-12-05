@@ -103,7 +103,7 @@ MonoBehaviour:
   timeText: []
   disableTimeLock: 0
   disableTimeLockTime: 0
-  itemDesc: An orange-colored key
+  itemDesc: An orange-colored key.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
