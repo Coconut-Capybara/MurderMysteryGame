@@ -34648,22 +34648,22 @@ MonoBehaviour:
   endText: {fileID: 4784059}
   endings:
   - You utterly failed to find any evidence, despite your years of experience. After
-    your long night, you just want to rest. Unfortunately the man that will now go
-    free wants you to sleep permanently.
-  - This case was harder than you anticipated and were only able to find one piece
-    of evidence. This is a stain on your reputation and the detective bureau no longer
+    your long night, you just want to rest. Unfortunately, the man that will now
+    go free wants you to sleep permanently.
+  - This case was harder than you anticipated. You were only able to find one piece
+    of evidence. This is a stain on your reputation. The detective bureau no longer
     wishes to be associated with you.
-  - You were halfway to cracking open this case; close but no cigar. Maybe if this
-    case was not so last minute, you could have been able to find the evidence you
-    needed.
-  - So you were able to get the murderer behind bars but the case wasn't as strong
+  - "You were halfway to cracking open this case; close but no cigar. Maybe if this
+    case wasn\u2019t so last minute, you could have been able to find the evidence
+    you needed."
+  - So you were able to get the murderer behind bars, but the case wasn't as strong
     as you wanted. You feel a pain in your chest that you could have done better.
     The guilt of not putting this murderer away for life will weigh heavy on you
     for the rest of your days.
   - Despite the time constraints, you were the right detective for the job. Not only
-    did you find every piece of evidence you needed but you were able to put away
-    the murderer for life. The next case better not be this rushed but you will not
-    complain about the bonus you got.
+    did you find every piece of evidence you needed, but you were able to put away
+    the murderer for life. The next case better not be this rushed, but you will
+    not complain about the bonus you got.
   evidenceNum: {fileID: 866243891}
   journalImages:
   - {fileID: 605113099}
