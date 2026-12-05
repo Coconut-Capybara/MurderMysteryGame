@@ -12117,7 +12117,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeController
   hoursLeft: 0
   minutesLeft: 60
-  isTesting: 1
+  isTesting: 0
   debugTimeLeft: 100
   timePanel: {fileID: 222521005}
   timeAwayText: {fileID: 361799325}

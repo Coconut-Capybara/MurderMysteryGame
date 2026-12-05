@@ -36,8 +36,8 @@ public class EndGameHandler : MonoBehaviour
 
     private void Start()
     {
-        instantEnd = InputSystem.actions.FindAction("InstantEnd");
-        restart = InputSystem.actions.FindAction("Restart");
+        //instantEnd = InputSystem.actions.FindAction("InstantEnd");
+        //restart = InputSystem.actions.FindAction("Restart");
         //evidenceNum.text = "Evidence Collected: " + totalHardEvidence;
     }
     /// <summary>
@@ -115,13 +115,13 @@ public class EndGameHandler : MonoBehaviour
     }
     private void Update()
     {
-        if (instantEnd.WasPressedThisFrame())
-        {
-            EndGame();
-        }
-        if(restart.WasPressedThisFrame())
-        {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-        }
+        //if (instantEnd.WasPressedThisFrame())
+        //{
+        //    EndGame();
+        //}
+        //if(restart.WasPressedThisFrame())
+        //{
+        //    SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        //}
     }
 }
