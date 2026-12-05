@@ -23983,9 +23983,12 @@ MonoBehaviour:
   altSprite1: {fileID: 0}
   altSprite2: {fileID: 0}
   usesAltSprites: 0
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1840529627}
   interactSound: {fileID: 0}
-  itemUseSounds: []
+  itemUseSounds:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 8300000, guid: 498dce188af908445b0e86e44a151d92, type: 3}
   hardEvidenceImage: {fileID: 391525554}
   hardEvidenceSprite: {fileID: -400149122, guid: 26d345655a507de40b3dc9df6bbc4726, type: 3}
   hardEvidenceDesc: Some hair from a struggle that occured here. This should help
@@ -24020,8 +24023,8 @@ MonoBehaviour:
   givesHardEvidence: 1
   hardEvidenceGO: {fileID: 122836871}
   changesItemDesc: 0
-  knifePanel: {fileID: 0}
-  knifeAnimLength: 0
+  knifePanel: {fileID: 1926563100}
+  knifeAnimLength: 1.35
   animationPlaying: 0
 --- !u!114 &1265145528
 MonoBehaviour:
