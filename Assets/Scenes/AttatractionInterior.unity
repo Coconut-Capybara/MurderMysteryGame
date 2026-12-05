@@ -31228,7 +31228,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectProperties
   thisObject: {fileID: 0}
-  isInteractable: 1
+  isInteractable: 0
   isGrabbable: 0
   canUseOn: 1
   consumable: 0
@@ -34720,7 +34720,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimeController
   hoursLeft: 0
   minutesLeft: 0
-  isTesting: 1
+  isTesting: 0
   debugTimeLeft: 100
   timePanel: {fileID: 579747944}
   timeAwayText: {fileID: 1022981996}
