@@ -101,11 +101,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
-  itemDesc: A hatchet.. looks sharp and powerful, yet a bit fragile.
+  disableTimeLock: 0
+  disableTimeLockTime: 0
+  itemDesc: A hatchet. Looks sharp and powerful, yet a bit fragile.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
   itemSprite: {fileID: 206099985, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
   highlightSprite: {fileID: -534557650, guid: 4b1151a7a2252bc40ac186fab6858c14, type: 3}
   altSprite1: {fileID: 0}

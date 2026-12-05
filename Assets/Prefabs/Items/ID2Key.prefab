@@ -101,11 +101,12 @@ MonoBehaviour:
   timeUsage: 
   resultsText: []
   timeText: []
-  itemDesc: A key that was hidden away
+  disableTimeLock: 0
+  disableTimeLockTime: 0
+  itemDesc: A key that was stuck to a rock.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
-  disableTimeLock: 0
   itemSprite: {fileID: -1414339743, guid: dd2930f7b2e364045a380edc27fc05da, type: 3}
   highlightSprite: {fileID: -577633046, guid: dd2930f7b2e364045a380edc27fc05da, type: 3}
   altSprite1: {fileID: 0}

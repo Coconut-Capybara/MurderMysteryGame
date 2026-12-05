@@ -73,7 +73,7 @@ MonoBehaviour:
   timeText: []
   disableTimeLock: 0
   disableTimeLockTime: 0
-  itemDesc: A resin eyeball
+  itemDesc: A mechanical eyeball.
   itemChangesDesc: 0
   usingItemChangeDesc: 0
   itemUseChangeDesc: 
