@@ -28983,7 +28983,7 @@ MonoBehaviour:
   itemUseSounds:
   - {fileID: 8300000, guid: 584d213c62db10d44862ccada8d2dcff, type: 3}
   - {fileID: 8300000, guid: 584d213c62db10d44862ccada8d2dcff, type: 3}
-  - {fileID: 0}
+  - {fileID: 8300000, guid: 498dce188af908445b0e86e44a151d92, type: 3}
   hardEvidenceImage: {fileID: 0}
   hardEvidenceSprite: {fileID: 0}
   hardEvidenceDesc: 
@@ -34657,7 +34657,7 @@ MonoBehaviour:
     of evidence. This is a stain on your reputation. The detective bureau no longer
     wishes to be associated with you.
   - "You were halfway to cracking open this case; close but no cigar. Maybe if this
-    case wasn\u2019t so last minute, you could have been able to find the evidence
+    case wasn\u2019t so last minute, you would've been able to find the evidence
     you needed."
   - So you were able to get the murderer behind bars, but the case wasn't as strong
     as you wanted. You feel a pain in your chest that you could have done better.
@@ -34665,8 +34665,8 @@ MonoBehaviour:
     for the rest of your days.
   - Despite the time constraints, you were the right detective for the job. Not only
     did you find every piece of evidence you needed, but you were able to put away
-    the murderer for life. The next case better not be this rushed, but you will
-    not complain about the bonus you got.
+    the murderer for life. The next case better not be this rushed, but you won't
+    complain about the bonus you got.
   evidenceNum: {fileID: 866243891}
   journalImages:
   - {fileID: 605113099}
