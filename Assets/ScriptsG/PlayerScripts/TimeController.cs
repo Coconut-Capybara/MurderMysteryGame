@@ -68,8 +68,7 @@ public class TimeController : MonoBehaviour
         }
         else if (minutesLeft > 0 && minutesLeft < 10)
         {
-            print("less than 10 mins");
-            timerText.text = hoursLeft.ToString() + ":0" + minutesLeft.ToString();
+            timerText.text = hoursLeft.ToString() + ":0" + minutesLeft.ToString() + " left";
         }
         else
         {
