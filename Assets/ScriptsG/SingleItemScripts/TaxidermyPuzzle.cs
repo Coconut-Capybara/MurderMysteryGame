@@ -138,7 +138,7 @@ public class TaxidermyPuzzle : NoItemInteractions
         puzzleActive = false;
         for (int i = 0; i < heads.Length; i++)
         {
-            heads[i].GetComponent<ObjectProperties>().timeUsage[0] = 30;
+            heads[i].GetComponent<ObjectProperties>().timeUsage[0] = 20;
         }
         headPos.x = 57;
     }
